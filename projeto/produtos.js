@@ -7,4 +7,8 @@ function listarProdutos() {
   return produtos;
 }
 
+function criarProduto (nome, preco) {
+  const novoProduto = {nome, preco}
+}
+
 module.exports = { listarProdutos };
